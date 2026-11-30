@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@theme {
+    --font-poppins: "Poppins", sans-serif;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+@layer base {
+    .loginInput {
+        @apply my-2 bg-transparent border rounded-lg border-gray-300 outline-none
+    }
+    .form {
+        @apply flex flex-col m-auto bg-white shadow-sm rounded-lg p-10 w-md
+    }
+    .loginBtn {
+        @apply align-middle bg-blue-400 p-2 text-white rounded-lg my-3 cursor-pointer
+    }
+    .sideLines {
+        @apply w-xs mx-8 mx-4 h-0.5 bg-gray-200 rounded-md opacity-70
+    }
+    .googleLoginBtn {
+        @apply flex justify-center p-2 rounded-lg items-center gap-2 cursor-pointer my-3 bg-black text-white
+    }
+    .currentUser {
+        @apply ml-auto bg-blue-800
+    }
+}
